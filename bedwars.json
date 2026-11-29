@@ -1,19 +1,19 @@
 {
-  "generatedAt": 1795921760,
+  "generatedAt": 1795922641,
   "source": "bedwars",
   "count": 10,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "score": 3135,
-      "wins": 36,
+      "score": 3315,
+      "wins": 38,
       "loses": 5,
-      "kills": 31,
-      "deaths": 31,
-      "destroyedBeds": 29,
+      "kills": 34,
+      "deaths": 33,
+      "destroyedBeds": 31,
       "winRate": 88,
-      "kd": 1.0
+      "kd": 1.03
     },
     {
       "name": "sjwj",
@@ -116,9 +116,9 @@
       "rank": 10,
       "score": 0,
       "wins": 0,
-      "loses": 0,
+      "loses": 2,
       "kills": 0,
-      "deaths": 0,
+      "deaths": 5,
       "destroyedBeds": 0,
       "winRate": 0,
       "kd": 0.0
