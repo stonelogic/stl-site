@@ -1,23 +1,23 @@
 {
-  "generatedAt": 1795937942,
+  "generatedAt": 1795938892,
   "source": "cyutime",
   "count": 31,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "total": 507527,
-      "month": 129565,
-      "week": 17752,
-      "year": 507527
+      "total": 507884,
+      "month": 129922,
+      "week": 18109,
+      "year": 507884
     },
     {
       "name": "mnbhjk",
       "rank": 2,
-      "total": 504801,
-      "month": 14345,
-      "week": 7263,
-      "year": 504801
+      "total": 505158,
+      "month": 14702,
+      "week": 7620,
+      "year": 505158
     },
     {
       "name": "feng_56",
@@ -164,8 +164,16 @@
       "year": 887
     },
     {
-      "name": "pcl2",
+      "name": "yourself8033",
       "rank": 21,
+      "total": 618,
+      "month": 618,
+      "week": 618,
+      "year": 618
+    },
+    {
+      "name": "pcl2",
+      "rank": 22,
       "total": 581,
       "month": 0,
       "week": 0,
@@ -173,7 +181,7 @@
     },
     {
       "name": "ljl12517",
-      "rank": 22,
+      "rank": 23,
       "total": 505,
       "month": 505,
       "week": 0,
@@ -181,7 +189,7 @@
     },
     {
       "name": "fwszd4",
-      "rank": 23,
+      "rank": 24,
       "total": 448,
       "month": 0,
       "week": 0,
@@ -189,19 +197,11 @@
     },
     {
       "name": "Mango152",
-      "rank": 24,
+      "rank": 25,
       "total": 397,
       "month": 397,
       "week": 397,
       "year": 397
-    },
-    {
-      "name": "yourself8033",
-      "rank": 25,
-      "total": 284,
-      "month": 284,
-      "week": 284,
-      "year": 284
     },
     {
       "name": "DFrgGSE",
