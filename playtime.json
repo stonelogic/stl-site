@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795941542,
+  "generatedAt": 1795942441,
   "source": "cyutime",
   "count": 32,
   "players": [
@@ -14,10 +14,10 @@
     {
       "name": "mnbhjk",
       "rank": 2,
-      "total": 505210,
-      "month": 14754,
-      "week": 7672,
-      "year": 505210
+      "total": 505505,
+      "month": 15049,
+      "week": 7967,
+      "year": 505505
     },
     {
       "name": "feng_56",
@@ -164,8 +164,16 @@
       "year": 887
     },
     {
-      "name": "yourself8033",
+      "name": "SVP",
       "rank": 21,
+      "total": 869,
+      "month": 869,
+      "week": 869,
+      "year": 869
+    },
+    {
+      "name": "yourself8033",
+      "rank": 22,
       "total": 618,
       "month": 618,
       "week": 618,
@@ -173,7 +181,7 @@
     },
     {
       "name": "pcl2",
-      "rank": 22,
+      "rank": 23,
       "total": 581,
       "month": 0,
       "week": 0,
@@ -181,7 +189,7 @@
     },
     {
       "name": "ljl12517",
-      "rank": 23,
+      "rank": 24,
       "total": 505,
       "month": 505,
       "week": 0,
@@ -189,7 +197,7 @@
     },
     {
       "name": "fwszd4",
-      "rank": 24,
+      "rank": 25,
       "total": 448,
       "month": 0,
       "week": 0,
@@ -197,7 +205,7 @@
     },
     {
       "name": "Mango152",
-      "rank": 25,
+      "rank": 26,
       "total": 397,
       "month": 397,
       "week": 397,
@@ -205,7 +213,7 @@
     },
     {
       "name": "DFrgGSE",
-      "rank": 26,
+      "rank": 27,
       "total": 264,
       "month": 0,
       "week": 0,
@@ -213,7 +221,7 @@
     },
     {
       "name": "Ganjing",
-      "rank": 27,
+      "rank": 28,
       "total": 236,
       "month": 236,
       "week": 0,
@@ -221,7 +229,7 @@
     },
     {
       "name": "hqwer",
-      "rank": 28,
+      "rank": 29,
       "total": 149,
       "month": 149,
       "week": 149,
@@ -229,7 +237,7 @@
     },
     {
       "name": "stmtxm",
-      "rank": 29,
+      "rank": 30,
       "total": 88,
       "month": 0,
       "week": 0,
@@ -237,7 +245,7 @@
     },
     {
       "name": "sjwj12517_1",
-      "rank": 30,
+      "rank": 31,
       "total": 60,
       "month": 0,
       "week": 0,
@@ -245,19 +253,11 @@
     },
     {
       "name": "qrnb_mc",
-      "rank": 31,
+      "rank": 32,
       "total": 22,
       "month": 22,
       "week": 0,
       "year": 22
-    },
-    {
-      "name": "SVP",
-      "rank": 32,
-      "total": 0,
-      "month": 0,
-      "week": 0,
-      "year": 0
     }
   ]
 }
