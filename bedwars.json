@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795939745,
+  "generatedAt": 1795940668,
   "source": "bedwars",
   "count": 11,
   "players": [
@@ -94,10 +94,10 @@
       "wins": 0,
       "loses": 1,
       "kills": 1,
-      "deaths": 3,
+      "deaths": 8,
       "destroyedBeds": 0,
       "winRate": 0,
-      "kd": 0.33
+      "kd": 0.12
     },
     {
       "name": "24511",
