@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1795945141,
+  "generatedAt": 1795946940,
   "source": "cyutime",
-  "count": 32,
+  "count": 33,
   "players": [
     {
       "name": "sjwj12517",
@@ -252,8 +252,16 @@
       "year": 60
     },
     {
-      "name": "qrnb_mc",
+      "name": "zhuxingyu0925",
       "rank": 32,
+      "total": 55,
+      "month": 55,
+      "week": 55,
+      "year": 55
+    },
+    {
+      "name": "qrnb_mc",
+      "rank": 33,
       "total": 22,
       "month": 22,
       "week": 0,
