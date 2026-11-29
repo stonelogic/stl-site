@@ -1,23 +1,23 @@
 {
-  "generatedAt": 1795942441,
+  "generatedAt": 1795943343,
   "source": "cyutime",
   "count": 32,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "total": 507884,
-      "month": 129922,
-      "week": 18109,
-      "year": 507884
+      "total": 508410,
+      "month": 130448,
+      "week": 18635,
+      "year": 508410
     },
     {
       "name": "mnbhjk",
       "rank": 2,
-      "total": 505505,
-      "month": 15049,
-      "week": 7967,
-      "year": 505505
+      "total": 506369,
+      "month": 15913,
+      "week": 8831,
+      "year": 506369
     },
     {
       "name": "feng_56",
@@ -100,8 +100,16 @@
       "year": 7761
     },
     {
-      "name": "mhjsa",
+      "name": "SVP",
       "rank": 13,
+      "total": 1464,
+      "month": 1464,
+      "week": 1464,
+      "year": 1464
+    },
+    {
+      "name": "mhjsa",
+      "rank": 14,
       "total": 1282,
       "month": 1282,
       "week": 1282,
@@ -109,7 +117,7 @@
     },
     {
       "name": "bollia",
-      "rank": 14,
+      "rank": 15,
       "total": 1117,
       "month": 0,
       "week": 0,
@@ -117,7 +125,7 @@
     },
     {
       "name": "fghj",
-      "rank": 15,
+      "rank": 16,
       "total": 1111,
       "month": 0,
       "week": 0,
@@ -125,7 +133,7 @@
     },
     {
       "name": "24511",
-      "rank": 16,
+      "rank": 17,
       "total": 1092,
       "month": 0,
       "week": 0,
@@ -133,7 +141,7 @@
     },
     {
       "name": "xbsjk_9696",
-      "rank": 17,
+      "rank": 18,
       "total": 1022,
       "month": 1022,
       "week": 1022,
@@ -141,7 +149,7 @@
     },
     {
       "name": "ovoppp",
-      "rank": 18,
+      "rank": 19,
       "total": 983,
       "month": 0,
       "week": 0,
@@ -149,7 +157,7 @@
     },
     {
       "name": "lidandan1",
-      "rank": 19,
+      "rank": 20,
       "total": 934,
       "month": 0,
       "week": 0,
@@ -157,19 +165,11 @@
     },
     {
       "name": "Tron_pug",
-      "rank": 20,
+      "rank": 21,
       "total": 887,
       "month": 0,
       "week": 0,
       "year": 887
-    },
-    {
-      "name": "SVP",
-      "rank": 21,
-      "total": 869,
-      "month": 869,
-      "week": 869,
-      "year": 869
     },
     {
       "name": "yourself8033",
@@ -188,8 +188,16 @@
       "year": 581
     },
     {
-      "name": "ljl12517",
+      "name": "Mango152",
       "rank": 24,
+      "total": 541,
+      "month": 541,
+      "week": 541,
+      "year": 541
+    },
+    {
+      "name": "ljl12517",
+      "rank": 25,
       "total": 505,
       "month": 505,
       "week": 0,
@@ -197,19 +205,11 @@
     },
     {
       "name": "fwszd4",
-      "rank": 25,
+      "rank": 26,
       "total": 448,
       "month": 0,
       "week": 0,
       "year": 448
-    },
-    {
-      "name": "Mango152",
-      "rank": 26,
-      "total": 397,
-      "month": 397,
-      "week": 397,
-      "year": 397
     },
     {
       "name": "DFrgGSE",
