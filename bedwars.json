@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1795940668,
+  "generatedAt": 1795941548,
   "source": "bedwars",
   "count": 11,
   "players": [
@@ -10,10 +10,10 @@
       "wins": 39,
       "loses": 5,
       "kills": 35,
-      "deaths": 34,
+      "deaths": 39,
       "destroyedBeds": 32,
       "winRate": 89,
-      "kd": 1.03
+      "kd": 0.9
     },
     {
       "name": "sjwj",
@@ -52,8 +52,20 @@
       "kd": 0.6
     },
     {
-      "name": "qrnb",
+      "name": "mnbhjk",
       "rank": 5,
+      "score": 165,
+      "wins": 2,
+      "loses": 1,
+      "kills": 4,
+      "deaths": 8,
+      "destroyedBeds": 1,
+      "winRate": 67,
+      "kd": 0.5
+    },
+    {
+      "name": "qrnb",
+      "rank": 6,
       "score": 150,
       "wins": 1,
       "loses": 1,
@@ -62,18 +74,6 @@
       "destroyedBeds": 0,
       "winRate": 50,
       "kd": 0.0
-    },
-    {
-      "name": "mnbhjk",
-      "rank": 6,
-      "score": 105,
-      "wins": 1,
-      "loses": 1,
-      "kills": 3,
-      "deaths": 5,
-      "destroyedBeds": 1,
-      "winRate": 50,
-      "kd": 0.6
     },
     {
       "name": "123456789191",
