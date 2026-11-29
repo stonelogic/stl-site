@@ -1,18 +1,18 @@
 {
-  "generatedAt": 1795938936,
+  "generatedAt": 1795939745,
   "source": "bedwars",
-  "count": 10,
+  "count": 11,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "score": 3315,
-      "wins": 38,
+      "score": 3400,
+      "wins": 39,
       "loses": 5,
-      "kills": 34,
-      "deaths": 33,
-      "destroyedBeds": 31,
-      "winRate": 88,
+      "kills": 35,
+      "deaths": 34,
+      "destroyedBeds": 32,
+      "winRate": 89,
       "kd": 1.03
     },
     {
@@ -88,8 +88,20 @@
       "kd": 0.0
     },
     {
-      "name": "24511",
+      "name": "Mango152",
       "rank": 8,
+      "score": 10,
+      "wins": 0,
+      "loses": 1,
+      "kills": 1,
+      "deaths": 3,
+      "destroyedBeds": 0,
+      "winRate": 0,
+      "kd": 0.33
+    },
+    {
+      "name": "24511",
+      "rank": 9,
       "score": 0,
       "wins": 0,
       "loses": 0,
@@ -101,7 +113,7 @@
     },
     {
       "name": "played",
-      "rank": 9,
+      "rank": 10,
       "score": 0,
       "wins": 0,
       "loses": 1,
@@ -113,7 +125,7 @@
     },
     {
       "name": "win2016",
-      "rank": 10,
+      "rank": 11,
       "score": 0,
       "wins": 0,
       "loses": 2,
