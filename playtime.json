@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1795926241,
+  "generatedAt": 1795927141,
   "source": "cyutime",
-  "count": 27,
+  "count": 28,
   "players": [
     {
       "name": "mnbhjk",
@@ -14,10 +14,10 @@
     {
       "name": "sjwj12517",
       "rank": 2,
-      "total": 496377,
-      "month": 118415,
-      "week": 6602,
-      "year": 496377
+      "total": 497061,
+      "month": 119099,
+      "week": 7286,
+      "year": 497061
     },
     {
       "name": "feng_56",
@@ -188,8 +188,16 @@
       "year": 264
     },
     {
-      "name": "Ganjing",
+      "name": "xbsjk_9696",
       "rank": 24,
+      "total": 254,
+      "month": 254,
+      "week": 254,
+      "year": 254
+    },
+    {
+      "name": "Ganjing",
+      "rank": 25,
       "total": 236,
       "month": 236,
       "week": 0,
@@ -197,7 +205,7 @@
     },
     {
       "name": "stmtxm",
-      "rank": 25,
+      "rank": 26,
       "total": 88,
       "month": 0,
       "week": 0,
@@ -205,7 +213,7 @@
     },
     {
       "name": "sjwj12517_1",
-      "rank": 26,
+      "rank": 27,
       "total": 60,
       "month": 0,
       "week": 0,
@@ -213,7 +221,7 @@
     },
     {
       "name": "qrnb_mc",
-      "rank": 27,
+      "rank": 28,
       "total": 22,
       "month": 22,
       "week": 0,
