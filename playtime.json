@@ -1,23 +1,23 @@
 {
-  "generatedAt": 1795913642,
+  "generatedAt": 1795919888,
   "source": "cyutime",
-  "count": 26,
+  "count": 27,
   "players": [
     {
       "name": "mnbhjk",
       "rank": 1,
-      "total": 497538,
-      "month": 7082,
-      "week": 0,
-      "year": 497538
+      "total": 499181,
+      "month": 8725,
+      "week": 1643,
+      "year": 499181
     },
     {
       "name": "sjwj12517",
       "rank": 2,
-      "total": 490642,
-      "month": 112680,
-      "week": 867,
-      "year": 490642
+      "total": 494838,
+      "month": 116876,
+      "week": 5063,
+      "year": 494838
     },
     {
       "name": "feng_56",
@@ -84,20 +84,20 @@
       "year": 9242
     },
     {
-      "name": "played",
+      "name": "win2016",
       "rank": 11,
+      "total": 7804,
+      "month": 6285,
+      "week": 6285,
+      "year": 7804
+    },
+    {
+      "name": "played",
+      "rank": 12,
       "total": 7761,
       "month": 349,
       "week": 0,
       "year": 7761
-    },
-    {
-      "name": "win2016",
-      "rank": 12,
-      "total": 3182,
-      "month": 1663,
-      "week": 1663,
-      "year": 3182
     },
     {
       "name": "bollia",
@@ -188,8 +188,16 @@
       "year": 236
     },
     {
-      "name": "stmtxm",
+      "name": "mhjsa",
       "rank": 24,
+      "total": 124,
+      "month": 124,
+      "week": 124,
+      "year": 124
+    },
+    {
+      "name": "stmtxm",
+      "rank": 25,
       "total": 88,
       "month": 0,
       "week": 0,
@@ -197,7 +205,7 @@
     },
     {
       "name": "sjwj12517_1",
-      "rank": 25,
+      "rank": 26,
       "total": 60,
       "month": 0,
       "week": 0,
@@ -205,7 +213,7 @@
     },
     {
       "name": "qrnb_mc",
-      "rank": 26,
+      "rank": 27,
       "total": 22,
       "month": 22,
       "week": 0,
