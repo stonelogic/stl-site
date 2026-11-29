@@ -1,15 +1,15 @@
 {
-  "generatedAt": 1795924441,
+  "generatedAt": 1795925341,
   "source": "cyutime",
   "count": 27,
   "players": [
     {
       "name": "mnbhjk",
       "rank": 1,
-      "total": 499894,
-      "month": 9438,
-      "week": 2356,
-      "year": 499894
+      "total": 500539,
+      "month": 10083,
+      "week": 3001,
+      "year": 500539
     },
     {
       "name": "sjwj12517",
@@ -46,10 +46,10 @@
     {
       "name": "Mmm",
       "rank": 6,
-      "total": 67585,
-      "month": 67118,
-      "week": 6533,
-      "year": 67585
+      "total": 68152,
+      "month": 67685,
+      "week": 7100,
+      "year": 68152
     },
     {
       "name": "qrnb",
@@ -100,8 +100,16 @@
       "year": 7761
     },
     {
-      "name": "bollia",
+      "name": "mhjsa",
       "rank": 13,
+      "total": 1282,
+      "month": 1282,
+      "week": 1282,
+      "year": 1282
+    },
+    {
+      "name": "bollia",
+      "rank": 14,
       "total": 1117,
       "month": 0,
       "week": 0,
@@ -109,7 +117,7 @@
     },
     {
       "name": "fghj",
-      "rank": 14,
+      "rank": 15,
       "total": 1111,
       "month": 0,
       "week": 0,
@@ -117,7 +125,7 @@
     },
     {
       "name": "24511",
-      "rank": 15,
+      "rank": 16,
       "total": 1092,
       "month": 0,
       "week": 0,
@@ -125,7 +133,7 @@
     },
     {
       "name": "ovoppp",
-      "rank": 16,
+      "rank": 17,
       "total": 983,
       "month": 0,
       "week": 0,
@@ -133,7 +141,7 @@
     },
     {
       "name": "lidandan1",
-      "rank": 17,
+      "rank": 18,
       "total": 934,
       "month": 0,
       "week": 0,
@@ -141,19 +149,11 @@
     },
     {
       "name": "Tron_pug",
-      "rank": 18,
+      "rank": 19,
       "total": 887,
       "month": 0,
       "week": 0,
       "year": 887
-    },
-    {
-      "name": "mhjsa",
-      "rank": 19,
-      "total": 612,
-      "month": 612,
-      "week": 612,
-      "year": 612
     },
     {
       "name": "pcl2",
