@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796048640,
+  "generatedAt": 1796207942,
   "source": "cyutime",
   "count": 33,
   "players": [
@@ -7,23 +7,23 @@
       "name": "sjwj12517",
       "rank": 1,
       "total": 511624,
-      "month": 133662,
+      "month": 0,
       "week": 1101,
       "year": 511624
     },
     {
       "name": "mnbhjk",
       "rank": 2,
-      "total": 508089,
-      "month": 17633,
-      "week": 1720,
-      "year": 508089
+      "total": 509216,
+      "month": 0,
+      "week": 2847,
+      "year": 509216
     },
     {
       "name": "feng_56",
       "rank": 3,
       "total": 118279,
-      "month": 27778,
+      "month": 0,
       "week": 0,
       "year": 118279
     },
@@ -31,7 +31,7 @@
       "name": "sjwj",
       "rank": 4,
       "total": 86578,
-      "month": 19971,
+      "month": 0,
       "week": 0,
       "year": 86578
     },
@@ -39,7 +39,7 @@
       "name": "Mmm",
       "rank": 5,
       "total": 75907,
-      "month": 75440,
+      "month": 0,
       "week": 0,
       "year": 75907
     },
@@ -47,7 +47,7 @@
       "name": "xiaoran8083",
       "rank": 6,
       "total": 71100,
-      "month": 1018,
+      "month": 0,
       "week": 0,
       "year": 71100
     },
@@ -55,7 +55,7 @@
       "name": "qrnb",
       "rank": 7,
       "total": 14715,
-      "month": 2265,
+      "month": 0,
       "week": 0,
       "year": 14715
     },
@@ -87,7 +87,7 @@
       "name": "win2016",
       "rank": 11,
       "total": 8879,
-      "month": 7360,
+      "month": 0,
       "week": 0,
       "year": 8879
     },
@@ -95,7 +95,7 @@
       "name": "played",
       "rank": 12,
       "total": 7761,
-      "month": 349,
+      "month": 0,
       "week": 0,
       "year": 7761
     },
@@ -103,7 +103,7 @@
       "name": "SVP",
       "rank": 13,
       "total": 1962,
-      "month": 1962,
+      "month": 0,
       "week": 0,
       "year": 1962
     },
@@ -111,7 +111,7 @@
       "name": "mhjsa",
       "rank": 14,
       "total": 1282,
-      "month": 1282,
+      "month": 0,
       "week": 0,
       "year": 1282
     },
@@ -143,7 +143,7 @@
       "name": "xbsjk_9696",
       "rank": 18,
       "total": 1022,
-      "month": 1022,
+      "month": 0,
       "week": 0,
       "year": 1022
     },
@@ -175,7 +175,7 @@
       "name": "yourself8033",
       "rank": 22,
       "total": 618,
-      "month": 618,
+      "month": 0,
       "week": 0,
       "year": 618
     },
@@ -191,7 +191,7 @@
       "name": "Mango152",
       "rank": 24,
       "total": 541,
-      "month": 541,
+      "month": 0,
       "week": 0,
       "year": 541
     },
@@ -199,7 +199,7 @@
       "name": "ljl12517",
       "rank": 25,
       "total": 505,
-      "month": 505,
+      "month": 0,
       "week": 0,
       "year": 505
     },
@@ -223,7 +223,7 @@
       "name": "Ganjing",
       "rank": 28,
       "total": 236,
-      "month": 236,
+      "month": 0,
       "week": 0,
       "year": 236
     },
@@ -231,7 +231,7 @@
       "name": "hqwer",
       "rank": 29,
       "total": 149,
-      "month": 149,
+      "month": 0,
       "week": 0,
       "year": 149
     },
@@ -255,7 +255,7 @@
       "name": "zhuxingyu0925",
       "rank": 32,
       "total": 55,
-      "month": 55,
+      "month": 0,
       "week": 0,
       "year": 55
     },
@@ -263,7 +263,7 @@
       "name": "qrnb_mc",
       "rank": 33,
       "total": 22,
-      "month": 22,
+      "month": 0,
       "week": 0,
       "year": 22
     }
