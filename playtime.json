@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796518441,
+  "generatedAt": 1796519341,
   "source": "cyutime",
   "count": 33,
   "players": [
@@ -76,20 +76,20 @@
       "year": 10761
     },
     {
-      "name": "groxpro",
+      "name": "win2016",
       "rank": 10,
+      "total": 9475,
+      "month": 596,
+      "week": 596,
+      "year": 9475
+    },
+    {
+      "name": "groxpro",
+      "rank": 11,
       "total": 9242,
       "month": 0,
       "week": 0,
       "year": 9242
-    },
-    {
-      "name": "win2016",
-      "rank": 11,
-      "total": 8879,
-      "month": 0,
-      "week": 0,
-      "year": 8879
     },
     {
       "name": "played",
