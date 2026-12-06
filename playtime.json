@@ -1,15 +1,15 @@
 {
-  "generatedAt": 1796531042,
+  "generatedAt": 1796531942,
   "source": "cyutime",
   "count": 34,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "total": 525822,
-      "month": 14198,
-      "week": 15299,
-      "year": 525822
+      "total": 526654,
+      "month": 15030,
+      "week": 16131,
+      "year": 526654
     },
     {
       "name": "mnbhjk",
@@ -38,10 +38,10 @@
     {
       "name": "Mmm",
       "rank": 5,
-      "total": 75907,
-      "month": 0,
-      "week": 0,
-      "year": 75907
+      "total": 76508,
+      "month": 601,
+      "week": 601,
+      "year": 76508
     },
     {
       "name": "xiaoran8083",
@@ -108,8 +108,16 @@
       "year": 1962
     },
     {
-      "name": "mhjsa",
+      "name": "Real_Really",
       "rank": 14,
+      "total": 1425,
+      "month": 1425,
+      "week": 1425,
+      "year": 1425
+    },
+    {
+      "name": "mhjsa",
+      "rank": 15,
       "total": 1282,
       "month": 0,
       "week": 0,
@@ -117,7 +125,7 @@
     },
     {
       "name": "bollia",
-      "rank": 15,
+      "rank": 16,
       "total": 1117,
       "month": 0,
       "week": 0,
@@ -125,7 +133,7 @@
     },
     {
       "name": "fghj",
-      "rank": 16,
+      "rank": 17,
       "total": 1111,
       "month": 0,
       "week": 0,
@@ -133,7 +141,7 @@
     },
     {
       "name": "24511",
-      "rank": 17,
+      "rank": 18,
       "total": 1092,
       "month": 0,
       "week": 0,
@@ -141,7 +149,7 @@
     },
     {
       "name": "xbsjk_9696",
-      "rank": 18,
+      "rank": 19,
       "total": 1022,
       "month": 0,
       "week": 0,
@@ -149,7 +157,7 @@
     },
     {
       "name": "ovoppp",
-      "rank": 19,
+      "rank": 20,
       "total": 983,
       "month": 0,
       "week": 0,
@@ -157,7 +165,7 @@
     },
     {
       "name": "lidandan1",
-      "rank": 20,
+      "rank": 21,
       "total": 934,
       "month": 0,
       "week": 0,
@@ -165,7 +173,7 @@
     },
     {
       "name": "Tron_pug",
-      "rank": 21,
+      "rank": 22,
       "total": 887,
       "month": 0,
       "week": 0,
@@ -173,19 +181,11 @@
     },
     {
       "name": "yourself8033",
-      "rank": 22,
+      "rank": 23,
       "total": 618,
       "month": 0,
       "week": 0,
       "year": 618
-    },
-    {
-      "name": "Real_Really",
-      "rank": 23,
-      "total": 591,
-      "month": 591,
-      "week": 591,
-      "year": 591
     },
     {
       "name": "pcl2",
