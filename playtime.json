@@ -1,15 +1,15 @@
 {
-  "generatedAt": 1796520241,
+  "generatedAt": 1796521141,
   "source": "cyutime",
   "count": 33,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "total": 522552,
-      "month": 10928,
-      "week": 12029,
-      "year": 522552
+      "total": 523015,
+      "month": 11391,
+      "week": 12492,
+      "year": 523015
     },
     {
       "name": "mnbhjk",
@@ -68,20 +68,20 @@
       "year": 12998
     },
     {
-      "name": "GreatBreak5858",
+      "name": "win2016",
       "rank": 9,
+      "total": 10864,
+      "month": 1985,
+      "week": 1985,
+      "year": 10864
+    },
+    {
+      "name": "GreatBreak5858",
+      "rank": 10,
       "total": 10761,
       "month": 0,
       "week": 0,
       "year": 10761
-    },
-    {
-      "name": "win2016",
-      "rank": 10,
-      "total": 10207,
-      "month": 1328,
-      "week": 1328,
-      "year": 10207
     },
     {
       "name": "groxpro",
