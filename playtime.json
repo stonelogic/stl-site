@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796539141,
+  "generatedAt": 1796540041,
   "source": "cyutime",
   "count": 34,
   "players": [
@@ -94,10 +94,10 @@
     {
       "name": "played",
       "rank": 12,
-      "total": 7761,
-      "month": 0,
-      "week": 0,
-      "year": 7761
+      "total": 8049,
+      "month": 288,
+      "week": 288,
+      "year": 8049
     },
     {
       "name": "Real_Really",
