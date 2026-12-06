@@ -1,7 +1,7 @@
 {
-  "generatedAt": 1796528342,
+  "generatedAt": 1796529242,
   "source": "cyutime",
-  "count": 33,
+  "count": 34,
   "players": [
     {
       "name": "sjwj12517",
@@ -236,8 +236,16 @@
       "year": 149
     },
     {
-      "name": "stmtxm",
+      "name": "Real_Really",
       "rank": 30,
+      "total": 93,
+      "month": 93,
+      "week": 93,
+      "year": 93
+    },
+    {
+      "name": "stmtxm",
+      "rank": 31,
       "total": 88,
       "month": 0,
       "week": 0,
@@ -245,7 +253,7 @@
     },
     {
       "name": "sjwj12517_1",
-      "rank": 31,
+      "rank": 32,
       "total": 60,
       "month": 0,
       "week": 0,
@@ -253,7 +261,7 @@
     },
     {
       "name": "zhuxingyu0925",
-      "rank": 32,
+      "rank": 33,
       "total": 55,
       "month": 0,
       "week": 0,
@@ -261,7 +269,7 @@
     },
     {
       "name": "qrnb_mc",
-      "rank": 33,
+      "rank": 34,
       "total": 22,
       "month": 0,
       "week": 0,
