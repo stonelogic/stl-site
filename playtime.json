@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796544541,
+  "generatedAt": 1796545441,
   "source": "cyutime",
   "count": 34,
   "players": [
@@ -70,10 +70,10 @@
     {
       "name": "win2016",
       "rank": 9,
-      "total": 10864,
-      "month": 1985,
-      "week": 1985,
-      "year": 10864
+      "total": 10973,
+      "month": 2094,
+      "week": 2094,
+      "year": 10973
     },
     {
       "name": "GreatBreak5858",
@@ -100,20 +100,20 @@
       "year": 8280
     },
     {
-      "name": "Real_Really",
+      "name": "SVP",
       "rank": 13,
+      "total": 2918,
+      "month": 956,
+      "week": 956,
+      "year": 2918
+    },
+    {
+      "name": "Real_Really",
+      "rank": 14,
       "total": 2658,
       "month": 2658,
       "week": 2658,
       "year": 2658
-    },
-    {
-      "name": "SVP",
-      "rank": 14,
-      "total": 2235,
-      "month": 273,
-      "week": 273,
-      "year": 2235
     },
     {
       "name": "mhjsa",
