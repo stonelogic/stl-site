@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797118741,
+  "generatedAt": 1797119658,
   "source": "cyutime",
   "count": 35,
   "players": [
@@ -100,20 +100,20 @@
       "year": 8280
     },
     {
-      "name": "SVP",
+      "name": "Real_Really",
       "rank": 13,
+      "total": 3245,
+      "month": 3245,
+      "week": 587,
+      "year": 3245
+    },
+    {
+      "name": "SVP",
+      "rank": 14,
       "total": 3103,
       "month": 1141,
       "week": 0,
       "year": 3103
-    },
-    {
-      "name": "Real_Really",
-      "rank": 14,
-      "total": 2658,
-      "month": 2658,
-      "week": 0,
-      "year": 2658
     },
     {
       "name": "linriver",
