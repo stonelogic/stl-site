@@ -1,23 +1,23 @@
 {
-  "generatedAt": 1797076475,
+  "generatedAt": 1797077371,
   "source": "cyutime",
   "count": 35,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "total": 535644,
-      "month": 24020,
-      "week": 5996,
-      "year": 535644
+      "total": 536284,
+      "month": 24660,
+      "week": 6636,
+      "year": 536284
     },
     {
       "name": "mnbhjk",
       "rank": 2,
-      "total": 524914,
-      "month": 15698,
-      "week": 5366,
-      "year": 524914
+      "total": 524951,
+      "month": 15735,
+      "week": 5403,
+      "year": 524951
     },
     {
       "name": "feng_56",
@@ -116,8 +116,16 @@
       "year": 2658
     },
     {
-      "name": "mhjsa",
+      "name": "linriver",
       "rank": 15,
+      "total": 1661,
+      "month": 1661,
+      "week": 1661,
+      "year": 1661
+    },
+    {
+      "name": "mhjsa",
+      "rank": 16,
       "total": 1282,
       "month": 0,
       "week": 0,
@@ -125,7 +133,7 @@
     },
     {
       "name": "bollia",
-      "rank": 16,
+      "rank": 17,
       "total": 1117,
       "month": 0,
       "week": 0,
@@ -133,7 +141,7 @@
     },
     {
       "name": "fghj",
-      "rank": 17,
+      "rank": 18,
       "total": 1111,
       "month": 0,
       "week": 0,
@@ -141,19 +149,11 @@
     },
     {
       "name": "24511",
-      "rank": 18,
+      "rank": 19,
       "total": 1092,
       "month": 0,
       "week": 0,
       "year": 1092
-    },
-    {
-      "name": "linriver",
-      "rank": 19,
-      "total": 1028,
-      "month": 1028,
-      "week": 1028,
-      "year": 1028
     },
     {
       "name": "xbsjk_9696",
