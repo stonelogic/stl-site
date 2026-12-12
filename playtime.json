@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1797050342,
+  "generatedAt": 1797051241,
   "source": "cyutime",
   "count": 34,
   "players": [
@@ -52,20 +52,20 @@
       "year": 71100
     },
     {
-      "name": "qrnb",
+      "name": "lijidan",
       "rank": 7,
+      "total": 14834,
+      "month": 1836,
+      "week": 1836,
+      "year": 14834
+    },
+    {
+      "name": "qrnb",
+      "rank": 8,
       "total": 14715,
       "month": 0,
       "week": 0,
       "year": 14715
-    },
-    {
-      "name": "lijidan",
-      "rank": 8,
-      "total": 13889,
-      "month": 891,
-      "week": 891,
-      "year": 13889
     },
     {
       "name": "win2016",
