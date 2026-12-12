@@ -1,23 +1,23 @@
 {
-  "generatedAt": 1797075558,
+  "generatedAt": 1797076475,
   "source": "cyutime",
   "count": 35,
   "players": [
     {
       "name": "sjwj12517",
       "rank": 1,
-      "total": 535198,
-      "month": 23574,
-      "week": 5550,
-      "year": 535198
+      "total": 535644,
+      "month": 24020,
+      "week": 5996,
+      "year": 535644
     },
     {
       "name": "mnbhjk",
       "rank": 2,
-      "total": 524468,
-      "month": 15252,
-      "week": 4920,
-      "year": 524468
+      "total": 524914,
+      "month": 15698,
+      "week": 5366,
+      "year": 524914
     },
     {
       "name": "feng_56",
@@ -148,8 +148,16 @@
       "year": 1092
     },
     {
-      "name": "xbsjk_9696",
+      "name": "linriver",
       "rank": 19,
+      "total": 1028,
+      "month": 1028,
+      "week": 1028,
+      "year": 1028
+    },
+    {
+      "name": "xbsjk_9696",
+      "rank": 20,
       "total": 1022,
       "month": 0,
       "week": 0,
@@ -157,7 +165,7 @@
     },
     {
       "name": "ovoppp",
-      "rank": 20,
+      "rank": 21,
       "total": 983,
       "month": 0,
       "week": 0,
@@ -165,7 +173,7 @@
     },
     {
       "name": "lidandan1",
-      "rank": 21,
+      "rank": 22,
       "total": 934,
       "month": 0,
       "week": 0,
@@ -173,7 +181,7 @@
     },
     {
       "name": "Tron_pug",
-      "rank": 22,
+      "rank": 23,
       "total": 887,
       "month": 0,
       "week": 0,
@@ -181,19 +189,11 @@
     },
     {
       "name": "yourself8033",
-      "rank": 23,
+      "rank": 24,
       "total": 618,
       "month": 0,
       "week": 0,
       "year": 618
-    },
-    {
-      "name": "linriver",
-      "rank": 24,
-      "total": 582,
-      "month": 582,
-      "week": 582,
-      "year": 582
     },
     {
       "name": "pcl2",
